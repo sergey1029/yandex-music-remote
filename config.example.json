@@ -1,0 +1,8 @@
+{
+  "port": 8080,
+  "httpsPort": 8443,
+  "https": false,
+  "pin": "",
+  "debugPort": 9222,
+  "appPath": ""
+}
